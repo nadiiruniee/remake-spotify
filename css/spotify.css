@@ -1,0 +1,130 @@
+audio {
+  display: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Indie Flower", cursive;
+}
+
+body {
+  background-color: #18230f;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.player {
+  background-color: #27391c;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+  box-shadow: 0 10px 30px #223118;
+}
+
+.cover {
+  width: 100%;
+  aspect-ratio: 1/1;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px #223118;
+}
+
+img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.info {
+  text-align: center;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  letter-spacing: 10px;
+}
+
+.artist {
+  font-size: 16px;
+  color: #476835;
+}
+
+.album {
+  font-weight: 400;
+}
+
+.progress-container {
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  height: 4px;
+  width: 100%;
+  background-color: #255f38;
+  border-radius: 2px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.progress {
+  height: 100%;
+  width: 10%;
+  background-color: #1f7d53;
+  border-radius: 2px;
+  transition: width 0.5s ease-in-out;
+}
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #255f38;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.control-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+}
+
+.control-btn:hover {
+  transform: scale(1.1);
+}
+
+.play-btn {
+  background-color: #1f7d53;
+  border-radius: 50%;
+  border: none;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 15px #204c2f;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.play-btn:hover {
+  transform: scale(1.1);
+}

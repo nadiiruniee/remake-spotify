@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+</head>
+<style>
+    body {
+        background-color: #8F614C;
+        font-family: "Cherry Bomb One", system-ui;
+        padding: 20px;
+        text-align: center;
+        font-weight: 400;
+        font-style: normal;
+        /* color: white; */
+    }
+
+    div {
+        background: white;
+        padding: 20px;
+        width: 60%;
+        margin: 20px auto;
+        border-radius: 20px;
+        box-shadow: 0 4px 10px #845945;
+    }
+
+    button {
+        background-color: black;
+        color: pink;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-weight: 600px;
+        cursor: pointer;
+        margin: 10px;
+        transition: all 1s ease;
+    }
+
+    button:hover {
+        background-color: pink;
+        color: black;
+        transform: scale(1.05);
+        /* transform: rotate(720deg); */
+    }
+
+    video, iframe {
+        border-radius: 15px;
+        box-shadow: 0 3px 8px black;
+    }
+</style>
+<body>
+    <div>
+        <h1>Audio</h1>
+        <audio controls>
+            <source src="IVE 아이브 'All Night (Feat. Saweetie)' Official Music Video.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <div>
+        <h1>video lokal paus</h1>
+        <video controls width="500px" id="paus">
+            <source type="video/mp4" src="videoplayback.mp4">
+        </video>
+        <br>
+        <button onclick="playPause()">play / pause</button>
+        <button onclick="zoom()">zoom</button>
+        <button onclick="normal()">normal</button>
+        <button onclick="kecil()">kecil</button>
+    </div>
+
+
+    <div>
+        <h1>video youtube</h1>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ai7H-0jEV9M?si=Uw2We4PUJNS1y-QS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <script>
+        var video2 = document.getElementById("paus")
+
+        function playPause (){
+            if(video2.paused){
+                video2.play();
+            } else {
+                video2.pause();
+            }
+        }
+
+        function zoom(){
+            video2.width = 800;
+        }
+
+        function normal(){
+            video2.width = 500;
+        }
+
+        function kecil(){
+            video2.width = 200;
+        }
+
+    </script>
+</body>
+</html>
